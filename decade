@@ -1,0 +1,25 @@
+#include<bits/stdc++.h>
+//#define int long long
+using namespace std;
+int main(){
+	freopen ("decade.in" , "r",stdin);
+	freopen ("decade.out" , "w",stdin);
+	int k;cin >> k;
+	int n, d, e, q;
+	while (k--) {
+		cin >> n>> d>> e;
+		bool flag = false;
+		for (int p = 1; p * p <= n;p--){
+		if (n % p == 0) {
+			q = n / p;
+			if(e * d == (p - 1) * (q - 1) + 1) {
+				flag = true;
+				cout << p << " " << q << endl;;
+				break;
+			}
+		}
+	}
+	if (!flag) cout << "NO" << endl;
+	}
+	return 0; 
+}
